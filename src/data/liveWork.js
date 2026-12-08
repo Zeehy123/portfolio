@@ -28,10 +28,17 @@ export const liveWork = [
     text: "A platform where students, parents and administrators anonymously rate teachers and recognise top staff and students each term. Live in 3+ schools with 1,000+ ratings.",
   },
   {
-    name: "Dereal Stay",
+    name: "My Grocery Shopper",
     role: "Freelance",
     period: "Oct 2026 – Nov 2026",
-    url: "https://derealstay.vercel.app/",
-    text: "A guest house management web application for handling rooms, bookings and day-to-day operations.",
+    url: "https://mpshopper-1.onrender.com/",
+    text: "A grocery shopping web application for browsing products, managing a cart and completing purchases.",
   },
+  // {
+  //   name: "Dereal Stay",
+  //   role: "Freelance",
+  //   period: "Oct 2026 – Nov 2026",
+  //   url: "https://derealstay.vercel.app/",
+  //   text: "A guest house management web application for handling rooms, bookings and day-to-day operations.",
+  // },
 ];

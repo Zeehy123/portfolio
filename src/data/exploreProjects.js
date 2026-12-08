@@ -5,6 +5,7 @@ import AmVideo from "../assets/videos/am_stock.mp4";
 import SmartInven from "../assets/images/smartinven.png";
 import InvenVideo from "../assets/videos/smartinven.mp4";
 import CashCoach from "../assets/images/cashcoach.png";
+import PaydPay from "../assets/images/PaydPay.png";
 export const exploreProjects = [
   {
     id: 1,
@@ -104,8 +105,8 @@ export const exploreProjects = [
     category: "Payment Dashboard",
     description:
       "A payment dashboard that provides users with insights into their transaction history, spending patterns, and financial health.",
-    image: ,
-    video: "/assets/videos/cashcoach.mp4",
+    image: PaydPay,
+    video: "/assets/videos/payDpay.mp4",
     tech: ["React", "Charts", "State Management"],
     details: {
       problem:

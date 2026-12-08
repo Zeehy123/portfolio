@@ -12,8 +12,8 @@ const roles = [
 ];
 
 const facts = [
-  { value: "4+", label: "years building for the web" },
-  { value: "5", label: "live products with real users" },
+  { value: "3+", label: "years building for the web" },
+  { value: "7", label: "live products with real users" },
   { value: "1", label: "federal ministry as a client" },
 ];
 
@@ -72,17 +72,11 @@ export default function Hero() {
         </div>
 
         <div className="mx-auto w-full max-w-sm lg:max-w-none">
-          <div className="relative">
-            <div
-              className="absolute -inset-3 rounded-t-[999px] rounded-b-3xl border border-primary/40"
-              aria-hidden="true"
-            />
-            <img
-              src={me}
-              alt="Portrait of Zainab Yusuf"
-              className="relative aspect-[4/5] w-full rounded-t-[999px] rounded-b-3xl object-cover shadow-frame"
-            />
-          </div>
+          <img
+            src={me}
+            alt="Portrait of Zainab Yusuf"
+            className="aspect-[4/5] w-full rounded-2xl object-cover shadow-frame"
+          />
         </div>
       </div>
     </section>

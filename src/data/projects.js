@@ -11,9 +11,61 @@ import cyberlogImg from "../assets/images/cyberlog.jpg";
 import cyberlogVideo from "../assets/videos/cyberlog.mp4";
 import linkerdImg from "../assets/images/linkerd.jpg";
 import linkerdVideo from "../assets/videos/linkerd.mp4";
+import dripystoryImg from "../assets/images/DripyStory.png";
+import dripystoryVideo from "../assets/videos/dripystory.mp4";
+import groceryshopperImg from "../assets/images/groceryshopper.png";
+import groceryshopperVideo from "../assets/videos/mygroceryshopper.mp4";
 
 // type must be one of: "Frontend", "Full-Stack", "Security"
 export const projects = [
+  {
+    id: "dripystory",
+    title: "DripyStory",
+    type: "Full-Stack",
+    category: "Social storytelling platform",
+    featured: true,
+    url: "https://dripystory-y2zc.onrender.com/",
+    description:
+      "A modern social storytelling platform for sharing moments, discovering stories and building an active community.",
+    image: dripystoryImg,
+    video: dripystoryVideo,
+    tech: ["React", "Django", "Full-Stack", "Social features"],
+    details: {
+      problem:
+        "Users needed a focused place to publish and discover personal stories without the clutter of traditional social feeds.",
+      solution:
+        "Built a full-stack storytelling experience with user profiles, story discovery and an engaging, responsive interface.",
+      highlights: [
+        "Story publishing and discovery",
+        "Responsive social feed experience",
+        "User-friendly community interactions",
+      ],
+    },
+  },
+  {
+    id: "grocery-shopper",
+    title: "My Grocery Shopper",
+    type: "Full-Stack",
+    category: "Online grocery shopping",
+    featured: true,
+    url: "https://mpshopper-1.onrender.com/",
+    description:
+      "A full-stack grocery shopping application for browsing products, managing a cart and completing purchases.",
+    image: groceryshopperImg,
+    video: groceryshopperVideo,
+    tech: ["React", "Django", "REST APIs", "E-commerce"],
+    details: {
+      problem:
+        "Customers needed a simple and reliable way to browse grocery products and manage purchases online.",
+      solution:
+        "Created a responsive grocery storefront with product browsing, cart management and a streamlined purchase experience.",
+      highlights: [
+        "Product browsing and categorised shopping",
+        "Cart and order management",
+        "Responsive desktop and mobile experience",
+      ],
+    },
+  },
   {
     id: "cyberlog",
     title: "CyberLog",
@@ -34,51 +86,6 @@ export const projects = [
         "Log file upload and one-click analysis",
         "Event volume chart with anomaly spikes highlighted",
         "Top source IPs and a live-style alert feed",
-      ],
-    },
-  },
-  {
-    id: "cashcoach",
-    title: "CashCoach",
-    type: "Full-Stack",
-    category: "Personal finance manager",
-    featured: true,
-    description:
-      "A personal finance app for tracking income and expenses, setting budgets and seeing where money goes each month.",
-    image: cashcoachImg,
-    tech: ["React", "Django", "Charts"],
-    details: {
-      problem:
-        "People track money across notes, bank apps and spreadsheets, so they never see the full picture.",
-      solution:
-        "One dashboard with income, expenses, categories and budgets, plus charts for balance trends and a monthly expense breakdown.",
-      highlights: [
-        "Income and expense tracking with custom categories",
-        "Balance trend chart and monthly breakdown",
-        "Budget and analytics views (income, expenses, income vs expenses)",
-      ],
-    },
-  },
-  {
-    id: "edusphere",
-    title: "Edusphere",
-    type: "Frontend",
-    category: "Online learning platform",
-    featured: true,
-    description:
-      "The complete frontend for an online learning platform, built for clear course navigation on any screen size.",
-    image: edusphereImg,
-    video: edusphereVideo,
-    tech: ["React", "Tailwind CSS", "REST APIs"],
-    details: {
-      problem:
-        "Students and educators needed a clean way to browse and take courses without cluttered screens or poor mobile support.",
-      solution:
-        "A responsive frontend made of reusable React components, with dynamic UI states and accessible layouts for courses and lessons.",
-      highlights: [
-        "Structured course and lesson layouts",
-        "Reusable, scalable UI components",
-        "Mobile-first and accessible design",
       ],
     },
   },
@@ -149,6 +156,29 @@ export const projects = [
     },
   },
   {
+    id: "edusphere",
+    title: "Edusphere",
+    type: "Frontend",
+    category: "Online learning platform",
+    featured: true,
+    description:
+      "The complete frontend for an online learning platform, built for clear course navigation on any screen size.",
+    image: edusphereImg,
+    video: edusphereVideo,
+    tech: ["React", "Tailwind CSS", "REST APIs"],
+    details: {
+      problem:
+        "Students and educators needed a clean way to browse and take courses without cluttered screens or poor mobile support.",
+      solution:
+        "A responsive frontend made of reusable React components, with dynamic UI states and accessible layouts for courses and lessons.",
+      highlights: [
+        "Structured course and lesson layouts",
+        "Reusable, scalable UI components",
+        "Mobile-first and accessible design",
+      ],
+    },
+  },
+  {
     id: "inventory",
     title: "Smart Inventory",
     type: "Full-Stack",
@@ -167,6 +197,28 @@ export const projects = [
         "Product and stock management (CRUD)",
         "Low-stock indicator and stock status chart",
         "Revenue overview across dates",
+      ],
+    },
+  },
+  {
+    id: "cashcoach",
+    title: "CashCoach",
+    type: "Full-Stack",
+    category: "Personal finance manager",
+    featured: true,
+    description:
+      "A personal finance app for tracking income and expenses, setting budgets and seeing where money goes each month.",
+    image: cashcoachImg,
+    tech: ["React", "Django", "Charts"],
+    details: {
+      problem:
+        "People track money across notes, bank apps and spreadsheets, so they never see the full picture.",
+      solution:
+        "One dashboard with income, expenses, categories and budgets, plus charts for balance trends and a monthly expense breakdown.",
+      highlights: [
+        "Income and expense tracking with custom categories",
+        "Balance trend chart and monthly breakdown",
+        "Budget and analytics views (income, expenses, income vs expenses)",
       ],
     },
   },

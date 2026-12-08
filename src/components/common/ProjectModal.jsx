@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { X } from "lucide-react";
+import { ArrowUpRight, X } from "lucide-react";
 
 export default function ProjectModal({ project, onClose }) {
   useEffect(() => {
@@ -89,6 +89,17 @@ export default function ProjectModal({ project, onClose }) {
                 </li>
               ))}
             </ul>
+            {project.url && (
+              <a
+                href={project.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-6 inline-flex items-center gap-2 rounded-full bg-primary px-5 py-3 font-semibold text-white transition hover:bg-primaryLight"
+              >
+                Visit live site
+                <ArrowUpRight size={18} />
+              </a>
+            )}
           </div>
         </div>
       </div>

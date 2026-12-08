@@ -13,8 +13,9 @@ export const experience = [
     role: "Freelance Web Developer",
     org: "Independent",
     place: "Remote",
-    period: "Feb 2025 – Nov 2026",
+    period: "Feb 2025 – Dec 2026",
     points: [
+      "A grocery shopping web application for browsing products, managing a cart and completing purchases.",
       "Delivered Dereal Stay, Performance Rating Services and a Smart Memo Tracking System for schools.",
       "Secured the memo system with two-factor authentication and automated its approval workflow.",
     ],
@@ -44,7 +45,14 @@ export const skills = [
   { group: "Languages", items: ["JavaScript", "Python", "PHP", "SQL"] },
   {
     group: "Frameworks and libraries",
-    items: ["React.js", "React Native", "Django", "Tailwind CSS", "Bootstrap"],
+    items: [
+      "React.js",
+      "Vite",
+      "React Native",
+      "Django",
+      "Tailwind CSS",
+      "Bootstrap",
+    ],
   },
   { group: "Databases", items: ["MySQL", "PostgreSQL"] },
 ];
